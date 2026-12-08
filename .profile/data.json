@@ -1,13 +1,13 @@
 {
- "key": "ccff1af7",
+ "key": "101626ef",
  "stars": 8,
- "contributions": 5462,
+ "contributions": 5829,
  "repos": 8,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   8684124
+   10340533
   ],
   [
    "Kotlin",
@@ -15,11 +15,11 @@
   ],
   [
    "JavaScript",
-   924226
+   992316
   ],
   [
    "CSS",
-   434964
+   591284
   ],
   [
    "Python",
@@ -108,11 +108,15 @@
     "today": false
    },
    {
-    "c": 174,
+    "c": 310,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 231,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,8 +124,8 @@
   ]
  ],
  "streak": {
-  "current": 47,
-  "longest": 47
+  "current": 48,
+  "longest": 48
  },
  "pins": [
   {
