@@ -1,13 +1,13 @@
 {
- "key": "9e07a1a7",
+ "key": "4bca7a32",
  "stars": 8,
- "contributions": 6545,
- "repos": 9,
+ "contributions": 6724,
+ "repos": 10,
  "followers": 5,
  "languages": [
   [
    "HTML",
-   10342299
+   10342357
   ],
   [
    "Kotlin",
@@ -20,6 +20,10 @@
   [
    "CSS",
    591284
+  ],
+  [
+   "Swift",
+   349449
   ],
   [
    "Python",
@@ -128,16 +132,20 @@
     "today": false
    },
    {
-    "c": 215,
+    "c": 258,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 136,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 51,
-  "longest": 51
+  "current": 52,
+  "longest": 52
  },
  "pins": [
   {
@@ -241,6 +249,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "telegram-ios-gift-exchange",
+   "url": "https://github.com/Dev-Angel-7553/telegram-ios-gift-exchange",
+   "text": "A native Swift prototype for exchanging collectible gifts in Telegram for iOS, with offers, counteroffers and exchange confirmations.",
+   "fork": false,
+   "stars": 0,
+   "language": "Swift",
    "topics": []
   },
   {
