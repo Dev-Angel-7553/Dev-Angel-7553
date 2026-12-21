@@ -1,17 +1,17 @@
 {
- "key": "987270bb",
- "stars": 8,
- "contributions": 8402,
+ "key": "e102ebd",
+ "stars": 11,
+ "contributions": 8638,
  "repos": 10,
- "followers": 6,
+ "followers": 7,
  "languages": [
   [
    "HTML",
-   11566889
+   11566946
   ],
   [
    "Kotlin",
-   2086560
+   2095578
   ],
   [
    "JavaScript",
@@ -107,11 +107,15 @@
   ],
   [
    {
-    "c": 97,
+    "c": 213,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 120,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -120,8 +124,8 @@
   ]
  ],
  "streak": {
-  "current": 60,
-  "longest": 60
+  "current": 61,
+  "longest": 61
  },
  "pins": [
   {
@@ -129,7 +133,7 @@
    "url": "https://github.com/Dev-Angel-7553/Aria-Android",
    "text": "Unofficial Yandex Music client for Android with word-by-word karaoke lyrics",
    "fork": false,
-   "stars": 3,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -168,7 +172,7 @@
    "url": "https://github.com/Dev-Angel-7553/Aria-Android",
    "text": "Unofficial Yandex Music client for Android with word-by-word karaoke lyrics",
    "fork": false,
-   "stars": 3,
+   "stars": 6,
    "language": "Kotlin",
    "topics": [
     "android",
