@@ -1,13 +1,13 @@
 {
- "key": "df34e4a0",
+ "key": "8ac1c208",
  "stars": 11,
- "contributions": 10356,
- "repos": 11,
+ "contributions": 10583,
+ "repos": 10,
  "followers": 8,
  "languages": [
   [
    "HTML",
-   428669449
+   428667542
   ],
   [
    "Kotlin",
@@ -15,11 +15,11 @@
   ],
   [
    "JavaScript",
-   992316
+   514038
   ],
   [
    "CSS",
-   591284
+   468960
   ],
   [
    "Swift",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   189725
+   55631
   ]
  ],
  "days": [
@@ -112,11 +112,15 @@
     "today": false
    },
    {
-    "c": 119,
+    "c": 248,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 98,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,8 +128,8 @@
   ]
  ],
  "streak": {
-  "current": 68,
-  "longest": 68
+  "current": 69,
+  "longest": 69
  },
  "pins": [
   {
@@ -262,15 +266,6 @@
    "name": "tg-test",
    "url": "https://github.com/Dev-Angel-7553/tg-test",
    "text": "Telegram test environment updates",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "kinodnevnik",
-   "url": "https://github.com/Dev-Angel-7553/kinodnevnik",
-   "text": "",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
