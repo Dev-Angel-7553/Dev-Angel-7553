@@ -1,13 +1,13 @@
 {
- "key": "275c9067",
+ "key": "1aa0eedc",
  "stars": 11,
- "contributions": 10832,
+ "contributions": 11050,
  "repos": 10,
  "followers": 8,
  "languages": [
   [
    "HTML",
-   428667599
+   428667655
   ],
   [
    "Kotlin",
@@ -122,18 +122,22 @@
     "today": false
    },
    {
-    "c": 105,
+    "c": 225,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 98,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 70,
-  "longest": 70
+  "current": 71,
+  "longest": 71
  },
  "pins": [
   {
